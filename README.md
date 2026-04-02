@@ -296,6 +296,4 @@ This demonstrates practical understanding of **SOC monitoring pipelines and dete
 ---
 
 ## 👤 Author
-
-Mohamed Hatem  
-Cybersecurity & SOC Learning Project
+**SecureMind Team (Blue Team)** Cybersecurity & SOC Learning Project
